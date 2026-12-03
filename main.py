@@ -9,20 +9,11 @@ mood = case["mood"]
 history = case["history"]
 message = case["message"]
 
-MOOD = {
-    "happy": "yay",
-    "sad": "hug",
-    "tired": "nap",
-    "anxious": "safe",
-    "angry": "vent",
-    "excited": "hype",
-    "lonely": "alone",
-    "bored": "game",
-}
+MOOD={"happy":"yay","sad":"hug","tired":"nap","anxious":"safe","angry":"vent","excited":"hype","lonely":"alone","bored":"game"}
 
 
 def words(s):
-    return re.findall(r"\w+", s)
+    return re.findall(r"[^\W_]+", s)
 
 
 def is_name(w):
